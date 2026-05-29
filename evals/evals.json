@@ -1,0 +1,23 @@
+{
+  "skill_name": "project-doc-maintainer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我刚想到一个会员等级重构的思路，先帮我整理成方案文档，后面我再确认要不要正式归档。",
+      "expected_output": "创建一个新的中文方案草稿文档到 docs/temp/，使用新的编号和未完成状态，不应直接转入正式目录。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "把支付回调审查结果整理一下，我认可这个结论了，再补一份后续修复记录。",
+      "expected_output": "将已认可的审查文档归档到 docs/reviews/，并使用相同编号创建或更新对应的审查修复文档。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "检查一下现在还有哪些方案和审查没有完成，给我一个可以继续做的清单。",
+      "expected_output": "扫描 docs/proposals/ 与 docs/reviews/ 的未完成文档，按编号输出续做清单，并提示相关临时草稿。",
+      "files": []
+    }
+  ]
+}
