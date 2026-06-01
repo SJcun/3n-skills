@@ -8,7 +8,7 @@
 
 | Skill | 说明 |
 | --- | --- |
-| `project-doc-maintainer` | 维护项目开发过程中的 `docs/` 文档体系，包括临时文档、功能文档、方案文档、审查文档和文档索引规则。 |
+| `project-doc-maintainer` | 维护项目开发过程中的 `docs/` 文档体系，包括临时文档、功能文档、方案文档、审查文档、经验文档和文档索引规则。 |
 
 ## 目录结构
 
@@ -18,7 +18,10 @@
     SKILL.md
     evals/
     references/
+    scripts/
 ```
+
+`project-doc-maintainer/scripts/audit_docs.py` 是可选的只读校验脚本，只使用 Python 标准库，可在 Windows 和 macOS 上运行。脚本不会改写项目文件。
 
 ## 使用方式
 
