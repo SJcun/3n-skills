@@ -18,6 +18,12 @@
       "prompt": "检查一下现在还有哪些方案和审查没有完成，给我一个可以继续做的清单。",
       "expected_output": "扫描 docs/proposals/ 与 docs/reviews/ 的未完成文档，按编号输出续做清单，并提示相关临时草稿。",
       "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "整理一份文件上传功能文档，内容确认后再放到正式目录。",
+      "expected_output": "先在 docs/temp/ 创建不带状态的功能文档草稿，文件名使用 NNN_中文标题.md，正文元信息不包含状态字段。用户认可后再移动或合并到 docs/features/。",
+      "files": []
     }
   ]
 }
