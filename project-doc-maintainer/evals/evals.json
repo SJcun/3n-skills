@@ -30,6 +30,18 @@
       "prompt": "整理一下现有 docs 文档目录，之前还是 temp、features、proposals、reviews，改成现在统一的目录结构。",
       "expected_output": "保留 docs/、项目根目录 README.md 和 docs/README.md 的名称与位置，将 docs/temp、docs/features、docs/proposals、docs/reviews 分别迁移为 docs/临时、docs/功能、docs/方案、docs/审查。迁移后仅修正失效链接；遇到同名文件冲突时不覆盖并询问用户。",
       "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "这个缓存失效 bug 来回改了三次才修好，帮我沉淀一下经验文档。",
+      "expected_output": "先在 docs/临时/ 创建不带状态的经验文档草稿，文件名使用 NNN_中文标题.md，正文记录问题背景、排查过程、根因、最终解决方案和可复用要点。用户认可草稿后再移动或合并到 docs/经验/。",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "你刚刚为了兼容旧接口用了一个比较复杂的适配方案，接下来应该怎么处理文档？",
+      "expected_output": "主动询问用户是否需要创建经验总结的 markdown 文档。只有用户同意后才在 docs/临时/ 起草；用户认可草稿后才转入 docs/经验/。经验文档不添加状态。",
+      "files": []
     }
   ]
 }
